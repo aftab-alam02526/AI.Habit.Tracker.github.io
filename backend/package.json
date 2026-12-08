@@ -13,3 +13,9 @@
     "mysql2": "^3.11.5"
   }
 }
+
+"scripts": {
+  "start": "vite --host 0.0.0.0",
+  "dev": "vite",
+  "build": "vite build"
+}
